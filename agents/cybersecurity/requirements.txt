@@ -1,0 +1,8 @@
+langgraph
+langchain
+langchain-cerebras
+kafka-python
+python-dotenv
+langchain==0.0.350
+langchain-community
+pypdf
